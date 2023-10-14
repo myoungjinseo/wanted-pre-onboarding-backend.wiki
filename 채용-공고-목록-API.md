@@ -5,9 +5,12 @@
 ### 본문
 |이름|타입|설명|
 |------|---|---|
+|employmentId|Long|채용 공고 id|
+|companyName|String|회사명|
+|country|String|국가|
+|region|String|지역|
 |position|String|채용 포지션|
 |compensation|Long|채용 보상금|
-|content|String|채용 내용|
 |skill|String|사용 기술|
 ## 예제
 GET : http://localhost:8080/findAll
