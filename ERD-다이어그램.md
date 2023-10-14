@@ -1,0 +1,1 @@
+![image](https://github.com/myoungjinseo/wanted-pre-onboarding-backend/assets/80959635/bdd0ed62-6e35-4cee-9d1a-925b083ab56a)
