@@ -1,6 +1,6 @@
 |메서드|URL|
 |------|---|
-|GET|http://localhost:8080/some/detail/{employmentId}/apply|
+|POST|http://localhost:8080/some/detail/{employmentId}/apply|
 ## 요청
 ### 본문
 |이름|타입|설명|
