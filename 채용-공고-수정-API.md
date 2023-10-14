@@ -32,7 +32,7 @@ URL : http://localhost:8080/api/employment/1
     "skill" : "Python"
 }
 ```
-### Response - Status : 201 
+### Response - Status : 200
 ```
 {
     "data": {
