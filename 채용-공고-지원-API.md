@@ -18,8 +18,7 @@
 
 ## 예제
 GET : http://localhost:8080/some/detail/3/apply
-### 현재 DB 데이터
-![image](https://github.com/myoungjinseo/wanted-pre-onboarding-backend/assets/80959635/856bdfdc-3f0c-4559-828b-c3ef99644df1)
+
 ### memberApplyRequest
 ```json
 {
